@@ -19,6 +19,6 @@
 <p align="center">
   <img
     alt="smrrshrr's GitHub streak"
-    src="https://streak-stats.demolab.com?user=smrrshrr&hide_border=true&background=00000000"
+    src="https://streak-stats.demolab.com?user=smrrshrr&hide_border=true&theme=transparent"
   />
 </p>
